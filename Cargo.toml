@@ -1,0 +1,13 @@
+[package]
+name = "diskspeed"
+version = "0.1.0"
+edition = "2021"
+description = "A CLI tool to benchmark disk/USB read and write speeds"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+humansize = "2"
+scopeguard = "1"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
